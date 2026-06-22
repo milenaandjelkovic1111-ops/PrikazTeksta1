@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Prikaz Teksta</string>
+
+    <string name="title_text">Приказ текста</string>
+    <string name="instructions">Изаберите текст за приказ (опција 1, 2, или 3):</string>
+    <string name="input_hint">Унеси редни број опције:</string>
+    <string name="button_text">Прикажи изабрани текст</string>
+
+    <string name="text1"><![CDATA[
+Ovo je prvi tekst. Možeš napisati nešto duže...
+Lorem ipsum dolor sit amet, consectetur adipiscing elit...
+    ]]></string>
+
+    <string name="text2"><![CDATA[
+Ovo je drugi tekst. Takođe neka bude duži...
+Sed ut perspiciatis unde omnis iste natus error sit voluptatem...
+    ]]></string>
+
+    <string name="text3"><![CDATA[
+Ovo je treći tekst...
+At vero eos et accusamus et iusto odio dignissimos ducimus...
+    ]]></string>
+</resources>
